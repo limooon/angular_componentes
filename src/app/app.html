@@ -1,0 +1,17 @@
+<h1>Welcome to Angular!</h1>
+<!--
+<app-producto></app-producto>
+<app-usuarios></app-usuarios>
+<app-servicios></app-servicios>
+<app-nosostros></app-nosostros>
+<app-block></app-block>
+<app-inicio></app-inicio>
+-->
+<nav>
+  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Inicio</a>
+  <a routerLink="/producto" routerLinkActive="active">Producto</a>
+  <a routerLink="/usuarios" routerLinkActive="active">Usuarios</a>
+  <a routerLink="/servicios" routerLinkActive="active">Servicios</a>
+  <a routerLink="/acerca" routerLinkActive="active">Nosotros</a>
+</nav>
+<router-outlet />
